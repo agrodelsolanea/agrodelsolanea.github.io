@@ -1,6 +1,16 @@
 {
- "gerado_em": "2026-11-23T10:36:12-03:00",
+ "gerado_em": "2026-11-24T08:20:07-03:00",
  "itens": [
+  {
+   "nome": "Semente H.alfac.cresp.verao Top",
+   "data": "2026-11-24",
+   "foto": "img/chegou/sementehalfaccrespveraotop.jpg"
+  },
+  {
+   "nome": "Botina Elast.b/pvc Prata Garra",
+   "data": "2026-11-24",
+   "foto": "img/chegou/botinaelastbpvcpratagarra.jpg"
+  },
   {
    "nome": "Roçadeira Lateral Toyama TBC52H 51.6CC Gas 2T Lâmina e Carretel",
    "data": "2026-11-16",
@@ -20,17 +30,7 @@
    "nome": "Motocultivador Gas Toyama TT75R-XP C/ Rodas e Enxadas de 75CM,",
    "data": "2026-11-16",
    "foto": "img/chegou/motocultivadorgastoyamatt75rxpcrodaseenxadasde75cm.jpg"
-  },
-  {
-   "nome": "Motobomba Toyama, TWP50S-XP, Auto Escorvante, 2X2, Gasolina 4T,",
-   "data": "2026-11-16",
-   "foto": "img/chegou/motobombatoyamatwp50sxpautoescorvante2x2gasolina4t.jpg"
-  },
-  {
-   "nome": "Carretel Automático Bate e Libera Toyama M10 X 125",
-   "data": "2026-11-16",
-   "foto": "img/chegou/carretelautomaticobateeliberatoyamam10x125.jpg"
   }
  ],
- "outros": 92
+ "outros": 121
 }
