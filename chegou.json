@@ -1,6 +1,26 @@
 {
- "gerado_em": "2026-11-24T08:20:07-03:00",
+ "gerado_em": "2026-11-26T08:20:07-03:00",
  "itens": [
+  {
+   "nome": "Tesoura Poda 07 Prem Thompson",
+   "data": "2026-11-25",
+   "foto": "img/chegou/tesourapoda07premthompson.jpg"
+  },
+  {
+   "nome": "Respirador 1/4 Facial Mastt 2001 P Alltec",
+   "data": "2026-11-25",
+   "foto": "img/chegou/respirador14facialmastt2001palltec.jpg"
+  },
+  {
+   "nome": "Pulverizador 01,5L Bartofil",
+   "data": "2026-11-25",
+   "foto": "img/chegou/pulverizador015lbartofil.jpg"
+  },
+  {
+   "nome": "Bota Pega Forte Jetsky Infantil C/f Azl 35/36",
+   "data": "2026-11-25",
+   "foto": "img/chegou/botapegafortejetskyinfantilcfazl3536.jpg"
+  },
   {
    "nome": "Semente H.alfac.cresp.verao Top",
    "data": "2026-11-24",
@@ -10,27 +30,7 @@
    "nome": "Botina Elast.b/pvc Prata Garra",
    "data": "2026-11-24",
    "foto": "img/chegou/botinaelastbpvcpratagarra.jpg"
-  },
-  {
-   "nome": "Roçadeira Lateral Toyama TBC52H 51.6CC Gas 2T Lâmina e Carretel",
-   "data": "2026-11-16",
-   "foto": "img/chegou/rocadeiralateraltoyamatbc52h516ccgas2tlaminaecarretel.jpg"
-  },
-  {
-   "nome": "Motosserra Toyama, TCS46H-16LP-GII, Gas 2T, 45CC, 2.3HP Max,",
-   "data": "2026-11-16",
-   "foto": "img/chegou/motosserratoyamatcs46h16lpgiigas2t45cc23hpmax.jpg"
-  },
-  {
-   "nome": "Motosserra Toyama TCS58FG2 54.5CC SABRE20SN Corrente 3/8 .058",
-   "data": "2026-11-16",
-   "foto": "img/chegou/motosserratoyamatcs58fg2545ccsabre20sncorrente38058.jpg"
-  },
-  {
-   "nome": "Motocultivador Gas Toyama TT75R-XP C/ Rodas e Enxadas de 75CM,",
-   "data": "2026-11-16",
-   "foto": "img/chegou/motocultivadorgastoyamatt75rxpcrodaseenxadasde75cm.jpg"
   }
  ],
- "outros": 121
+ "outros": 128
 }
