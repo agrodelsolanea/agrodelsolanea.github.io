@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-26T08:20:07-03:00",
+ "gerado_em": "2026-11-30T10:43:48-03:00",
  "itens": [
   {
    "nome": "Tesoura Poda 07 Prem Thompson",
@@ -22,15 +22,15 @@
    "foto": "img/chegou/botapegafortejetskyinfantilcfazl3536.jpg"
   },
   {
+   "nome": "Torneira Pl.jardim 1/2X3/4 Pt Kron",
+   "data": "2026-11-24",
+   "foto": "img/chegou/torneirapljardim12x34ptkron.jpg"
+  },
+  {
    "nome": "Semente H.alfac.cresp.verao Top",
    "data": "2026-11-24",
    "foto": "img/chegou/sementehalfaccrespveraotop.jpg"
-  },
-  {
-   "nome": "Botina Elast.b/pvc Prata Garra",
-   "data": "2026-11-24",
-   "foto": "img/chegou/botinaelastbpvcpratagarra.jpg"
   }
  ],
- "outros": 128
+ "outros": 110
 }
