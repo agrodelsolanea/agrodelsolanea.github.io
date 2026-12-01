@@ -1,6 +1,26 @@
 {
- "gerado_em": "2026-11-30T10:43:48-03:00",
+ "gerado_em": "2026-12-01T08:20:07-03:00",
  "itens": [
+  {
+   "nome": "Substrato Plantio 3L Terral",
+   "data": "2026-11-30",
+   "foto": "img/chegou/substratoplantio3lterral.jpg"
+  },
+  {
+   "nome": "Semente H.tomate Sta Cruz Felt.",
+   "data": "2026-11-30",
+   "foto": "img/chegou/sementehtomatestacruzfelt.jpg"
+  },
+  {
+   "nome": "Semente H.salsa Grauda Feltrin",
+   "data": "2026-11-30",
+   "foto": "img/chegou/sementehsalsagraudafeltrin.jpg"
+  },
+  {
+   "nome": "Semente H.rucula Cultiv.feltrin",
+   "data": "2026-11-30",
+   "foto": "img/chegou/sementehruculacultivfeltrin.jpg"
+  },
   {
    "nome": "Tesoura Poda 07 Prem Thompson",
    "data": "2026-11-25",
@@ -10,27 +30,7 @@
    "nome": "Respirador 1/4 Facial Mastt 2001 P Alltec",
    "data": "2026-11-25",
    "foto": "img/chegou/respirador14facialmastt2001palltec.jpg"
-  },
-  {
-   "nome": "Pulverizador 01,5L Bartofil",
-   "data": "2026-11-25",
-   "foto": "img/chegou/pulverizador015lbartofil.jpg"
-  },
-  {
-   "nome": "Bota Pega Forte Jetsky Infantil C/f Azl 35/36",
-   "data": "2026-11-25",
-   "foto": "img/chegou/botapegafortejetskyinfantilcfazl3536.jpg"
-  },
-  {
-   "nome": "Torneira Pl.jardim 1/2X3/4 Pt Kron",
-   "data": "2026-11-24",
-   "foto": "img/chegou/torneirapljardim12x34ptkron.jpg"
-  },
-  {
-   "nome": "Semente H.alfac.cresp.verao Top",
-   "data": "2026-11-24",
-   "foto": "img/chegou/sementehalfaccrespveraotop.jpg"
   }
  ],
- "outros": 110
+ "outros": 129
 }
