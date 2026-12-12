@@ -1,6 +1,11 @@
 {
- "gerado_em": "2026-12-07T10:37:50-03:00",
+ "gerado_em": "2026-12-12T08:20:04-03:00",
  "itens": [
+  {
+   "nome": "Pulverizador 2,0L Comp Previa Vonder",
+   "data": "2026-12-11",
+   "foto": "img/chegou/pulverizador20lcomppreviavonder.jpg"
+  },
   {
    "nome": "Substrato Plantio 3L Terral",
    "data": "2026-11-30",
@@ -25,12 +30,7 @@
    "nome": "Semente H.agriao da Terra Tops.",
    "data": "2026-11-30",
    "foto": "img/chegou/sementehagriaodaterratops.jpg"
-  },
-  {
-   "nome": "Tesoura Poda 07 Prem Thompson",
-   "data": "2026-11-25",
-   "foto": "img/chegou/tesourapoda07premthompson.jpg"
   }
  ],
- "outros": 133
+ "outros": 177
 }
