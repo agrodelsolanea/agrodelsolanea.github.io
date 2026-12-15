@@ -1,6 +1,16 @@
 {
- "gerado_em": "2026-12-12T08:20:04-03:00",
+ "gerado_em": "2026-12-15T08:20:07-03:00",
  "itens": [
+  {
+   "nome": "Forth FRUTAS12X400G Reg SP0032042000009",
+   "data": "2026-12-14",
+   "foto": "img/chegou/forthfrutas12x400gregsp0032042000009.jpg"
+  },
+  {
+   "nome": "Forth FLORES12X400G Reg SP0032042000008",
+   "data": "2026-12-14",
+   "foto": "img/chegou/forthflores12x400gregsp0032042000008.jpg"
+  },
   {
    "nome": "Pulverizador 2,0L Comp Previa Vonder",
    "data": "2026-12-11",
@@ -20,17 +30,7 @@
    "nome": "Semente H.salsa Grauda Feltrin",
    "data": "2026-11-30",
    "foto": "img/chegou/sementehsalsagraudafeltrin.jpg"
-  },
-  {
-   "nome": "Semente H.rucula Cultiv.feltrin",
-   "data": "2026-11-30",
-   "foto": "img/chegou/sementehruculacultivfeltrin.jpg"
-  },
-  {
-   "nome": "Semente H.agriao da Terra Tops.",
-   "data": "2026-11-30",
-   "foto": "img/chegou/sementehagriaodaterratops.jpg"
   }
  ],
- "outros": 177
+ "outros": 156
 }
