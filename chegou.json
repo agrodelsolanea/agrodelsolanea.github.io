@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-17T08:20:06-03:00",
+ "gerado_em": "2026-12-21T10:33:37-03:00",
  "itens": [
   {
    "nome": "Tesoura P/cerca Viva",
    "data": "2026-12-16",
    "foto": "img/chegou/tesourapcercaviva.jpg"
+  },
+  {
+   "nome": "Engate Rapido para Jardim",
+   "data": "2026-12-16",
+   "foto": "img/chegou/engaterapidoparajardim.jpg"
+  },
+  {
+   "nome": "Adaptador para Jardim",
+   "data": "2026-12-16",
+   "foto": "img/chegou/adaptadorparajardim.jpg"
   },
   {
    "nome": "Forth FRUTAS12X400G Reg SP0032042000009",
@@ -20,17 +30,7 @@
    "nome": "Pulverizador 2,0L Comp Previa Vonder",
    "data": "2026-12-11",
    "foto": "img/chegou/pulverizador20lcomppreviavonder.jpg"
-  },
-  {
-   "nome": "Substrato Plantio 3L Terral",
-   "data": "2026-11-30",
-   "foto": "img/chegou/substratoplantio3lterral.jpg"
-  },
-  {
-   "nome": "Semente H.tomate Sta Cruz Felt.",
-   "data": "2026-11-30",
-   "foto": "img/chegou/sementehtomatestacruzfelt.jpg"
   }
  ],
- "outros": 141
+ "outros": 156
 }
