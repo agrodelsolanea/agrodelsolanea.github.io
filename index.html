@@ -143,24 +143,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <a class="faixa-promo-home" href="promocoes.html" id="faixaPromo">
   <div class="container faixa-promo-int">
-    <span><span class="fp-txt-ativa" hidden><strong>Semana do Agricultor:</strong> ferramentas e bombas em promoção só até sábado (01/08)</span><span class="fp-txt-neutra"><strong>Promoções:</strong> veja o que está em oferta na loja</span></span>
+    <span><strong>Promoções:</strong> veja o que está em oferta na loja</span>
     <span class="fp-cta">Ver promoções <i class="ri-arrow-right-line"></i></span>
   </div>
 </a>
-<script>
-(function () {
-  // A campanha tem JANELA (inicio e fim). Fora dela a faixa fica no texto neutro, entao ela
-  // nunca mais anuncia campanha vencida nem estreia antes da hora. Pra ligar a proxima,
-  // mexer so nestas 2 datas e no texto do span .fp-txt-ativa.
-  var inicio = new Date('2026-07-30T00:00:00-03:00');
-  var fim = new Date('2026-08-02T00:00:00-03:00');
-  var agora = new Date();
-  if (agora >= inicio && agora < fim) {
-    document.querySelectorAll('.fp-txt-ativa').forEach(function (e) { e.hidden = false; });
-    document.querySelectorAll('.fp-txt-neutra').forEach(function (e) { e.hidden = true; });
-  }
-})();
-</script>
 <section class="reels" id="videos">
   <div class="container">
     <span class="rotulo centro">Vídeos</span>
@@ -352,9 +338,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <ul class="chegou-lista" id="chegouLista"></ul>
       <p class="chegou-nota">Entradas recentes do nosso estoque. Consulte disponibilidade e preço pelo WhatsApp.</p>
     </div>
-    <div class="galeria">
-      <img src="img/post-maquinas.jpeg" alt="Mês do agricultor: semana das máquinas, motosserra em destaque na loja" loading="lazy">
-      <img src="img/post-bombas.jpeg" alt="Semana das bombas: bombas d'água e submersas em oferta" loading="lazy">
+    <div class="galeria" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));max-width:960px;margin-left:auto;margin-right:auto">
       <img src="img/post-capim.jpeg" alt="Sementes de capim disponíveis: Decumbens, Mombaça e Massai" loading="lazy">
       <img src="img/post-adubo-pole.jpeg" alt="Adubo orgânico Pole para flores e jardins" loading="lazy">
       <img src="img/post-matabicheira.jpeg" alt="Matabicheira em aerossol de ação rápida" loading="lazy">
