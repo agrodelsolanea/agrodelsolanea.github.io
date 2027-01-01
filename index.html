@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.5.0/remixicon.min.css">
-  <link rel="stylesheet" href="css/style.css?v=20260927">
+  <link rel="stylesheet" href="css/style.css?v=20270101">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -127,6 +127,111 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="hero-bg" role="img" aria-label="Fachada da loja Agrodel Agropecuária no centro de Solânea PB"></div>
   <div class="container hero-inner">
     <span class="selo"><i class="ri-plant-line"></i> No campo desde 1990</span>
+    <!-- Selo "Loja aberta / Loja fechada": nasce escondido (sem JS nao aparece nem
+         ocupa espaco). O script fica AQUI, e nao no js/main.js, para o selo ja estar
+         pronto quando o titulo abaixo for desenhado: assim a pagina nao pula. -->
+    <div class="status-loja" id="statusLoja" data-nosnippet hidden></div>
+    <script id="statusLojaJs">
+    (function () {
+      // HORARIO DA LOJA: unico lugar do JS com o horario. Ao mudar, mudar tambem o
+      // JSON-LD e os textos desta pagina e da manutencao.html.
+      // Posicao 0 = domingo ... 6 = sabado; null = nao abre.
+      var UTIL = ['07:30', '17:15'];
+      var HORARIO = [null, UTIL, UTIL, UTIL, UTIL, UTIL, ['07:00', '15:00']];
+
+      // Datas avulsas em que a loja nao abre, 'AAAA-MM-DD'. O selo diz "Hoje fechada",
+      // nunca "feriado".
+      var FECHADO_EXTRA = ['2027-01-02'];
+
+      // Dias com horario diferente do normal. Como usar: uma linha por data, com a hora
+      // de abrir e a de fechar (HH:MM), virgula entre as linhas. Exemplo:
+      //   '2027-12-24': ['07:30', '12:00']
+      // Vale tambem para abrir num domingo ou feriado. Se a data estiver tambem em
+      // FECHADO_EXTRA, vale fechada.
+      var HORARIO_ESPECIAL = {};
+
+      // Feriados em que a loja fecha, MM-DD. Os que mudam de data saem da Pascoa:
+      // segunda e terca de Carnaval, Sexta-feira Santa e Corpus Christi.
+      var FERIADOS = ['01-01', '04-21', '05-01', '06-13', '08-05', '09-07',
+                      '10-12', '11-02', '11-15', '11-20', '11-26', '12-25'];
+      var DIAS_DA_PASCOA = [-48, -47, -2, 60];
+      // Dia do Comerciario: terceira segunda-feira de setembro. Fonte: convencao coletiva
+      // 2026/2027, clausula 44, que vale ate 30/06/2027. CONFERIR quando sair a nova.
+      function ehComerciario(d) {
+        return d.getUTCMonth() === 8 && d.getUTCDay() === 1 && Math.ceil(d.getUTCDate() / 7) === 3;
+      }
+
+      var DIA = 864e5, NOMES = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+      var el = document.getElementById('statusLoja');
+
+      function pascoa(ano) { // Meeus/Jones/Butcher, calendario gregoriano
+        var a = ano % 19, b = Math.floor(ano / 100), c = ano % 100;
+        var d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25);
+        var g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30;
+        var i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7;
+        var m = Math.floor((a + 11 * h + 22 * l) / 451), n = h + l - 7 * m + 114;
+        return Date.UTC(ano, Math.floor(n / 31) - 1, (n % 31) + 1);
+      }
+      function minutos(hhmm) { return +hhmm.slice(0, 2) * 60 + +hhmm.slice(3); }
+      function porExtenso(hhmm) { // '07:30' vira 7h30; '07:00' vira 7h
+        return +hhmm.slice(0, 2) + 'h' + (hhmm.slice(3) === '00' ? '' : hhmm.slice(3));
+      }
+      // dia = meia-noite da data de Solanea, em UTC. Devolve o horario do dia (ou null)
+      // e, se fechou num dia em que a loja normalmente abriria, o motivo.
+      function situacao(dia) {
+        var iso = new Date(dia).toISOString().slice(0, 10);
+        var normal = HORARIO[new Date(dia).getUTCDay()];
+        if (FECHADO_EXTRA.indexOf(iso) !== -1) return { hora: null, motivo: normal && 'extra' };
+        if (HORARIO_ESPECIAL[iso]) return { hora: HORARIO_ESPECIAL[iso] };
+        var daPascoa = Math.round((dia - pascoa(+iso.slice(0, 4))) / DIA);
+        if (FERIADOS.indexOf(iso.slice(5)) !== -1 || DIAS_DA_PASCOA.indexOf(daPascoa) !== -1 ||
+            ehComerciario(new Date(dia))) {
+          return { hora: null, motivo: normal && 'feriado' };
+        }
+        return { hora: normal };
+      }
+      function estado() {
+        // Relogio de Solanea (UTC-3, sem horario de verao), nunca o fuso do aparelho.
+        var agora = Date.now() - 3 * 36e5, hoje = Math.floor(agora / DIA) * DIA;
+        var minuto = Math.floor((agora - hoje) / 6e4), s = situacao(hoje);
+        function chama(n) {
+          if (n < 2) return n ? 'amanhã' : 'hoje';
+          var d = new Date(hoje + n * DIA);
+          if (n < 7) return NOMES[d.getUTCDay()];
+          return 'dia ' + d.toISOString().slice(8, 10) + '/' + d.toISOString().slice(5, 7);
+        }
+        if (s.hora && minuto >= minutos(s.hora[0]) && minuto < minutos(s.hora[1])) {
+          return { aberta: true, texto: 'Loja aberta · fecha às ' + porExtenso(s.hora[1]) };
+        }
+        // Proxima abertura. O primeiro dia normal pulado no caminho vira aviso, para
+        // ninguem vir num dia que parece de loja aberta.
+        var n = s.hora && minuto < minutos(s.hora[0]) ? 0 : 1, aviso = '', p;
+        while (!(p = situacao(hoje + n * DIA)).hora) {
+          if (p.motivo && !aviso) {
+            aviso = chama(n) + (p.motivo === 'feriado' ? ' é feriado' : ' fechada');
+            aviso = aviso.charAt(0).toUpperCase() + aviso.slice(1);
+          }
+          if (++n > 60) return { texto: 'Loja fechada' };
+        }
+        if (s.motivo) aviso = s.motivo === 'feriado' ? 'Feriado hoje' : 'Hoje fechada';
+        return { texto: (aviso || 'Loja fechada') + ' · abre ' + chama(n) + ' às ' + porExtenso(p.hora[0]) };
+      }
+      function atualiza() {
+        var e = estado();
+        if (el.textContent === e.texto) return;
+        el.textContent = e.texto;
+        el.className = 'status-loja ' + (e.aberta ? 'aberta' : 'fechada');
+        el.hidden = false;
+      }
+      function aCadaMinuto() { // acerta o passo com a virada do minuto
+        atualiza();
+        setTimeout(aCadaMinuto, 6e4 - Date.now() % 6e4 + 20);
+      }
+      aCadaMinuto();
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) atualiza(); });
+      window.addEventListener('pageshow', atualiza);
+    })();
+    </script>
     <h1>Tudo para o campo<br><em>em um só lugar</em></h1>
     <p class="hero-sub">Sementes, adubos, defensivos, irrigação, ferramentas e muito mais. Atendimento de confiança para o produtor rural do Brejo Paraibano.</p>
     <div class="hero-ctas">

@@ -113,6 +113,18 @@ h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); margin-bottom: .6rem; }
   color: var(--amarelo); font-weight: 700; font-size: .82rem; letter-spacing: .06em;
   text-transform: uppercase; padding: .45rem 1rem; border-radius: 999px; margin-bottom: 1.4rem;
 }
+/* Selo "Loja aberta / Loja fechada" (so na home; o script esta no index.html).
+   Uma linha so, sempre: a altura nao muda quando o texto muda. */
+.status-loja {
+  display: flex; align-items: center; gap: .5rem; width: fit-content; max-width: 100%;
+  margin: -.5rem 0 1.4rem; padding: .4rem .95rem; border-radius: 999px;
+  background: rgba(16,46,24,.72); border: 1px solid rgba(255,255,255,.28);
+  color: var(--branco); font-weight: 700; font-size: .88rem; line-height: 1.5; white-space: nowrap;
+}
+.status-loja::before { content: ''; flex: none; width: .6rem; height: .6rem; border-radius: 50%; }
+.status-loja.aberta::before { background: var(--verde-vivo); }
+.status-loja.fechada::before { background: #ff7a6b; }
+@media (max-width: 360px) { .status-loja { font-size: .78rem; padding: .4rem .75rem; } }
 .hero h1 { font-size: clamp(2.3rem, 5.6vw, 3.7rem); margin-bottom: 1.1rem; }
 .hero h1 em { font-style: normal; color: var(--amarelo); }
 .hero-sub { font-size: 1.1rem; color: #dcead9; max-width: 540px; margin-bottom: 1.8rem; }
