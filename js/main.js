@@ -490,7 +490,7 @@ if ('IntersectionObserver' in window) {
 
 var CAMPANHAS_MES = {
   1:  { nome: "Janeiro Branco",      cor: "#7a8b99",  corTxt: "#657684",  corClara: "#82929f", 
-       faixaFundo: "#7f909d",  faixaTinta: "#152a17",  icone: "ri-mental-health-line",   tema: "Saúde mental e cuidado com a própria cabeça.", apoio: true },
+       faixaFundo: "#ffffff",  faixaTinta: "#152a17",  icone: "ri-mental-health-line",   tema: "Saúde mental e cuidado com a própria cabeça.", apoio: true },
   2:  { nome: "Fevereiro Roxo",      cor: "#6a3d9a",  corTxt: "#6a3d9a",  corClara: "#a580cd", 
        faixaFundo: "#6a3d9a",  faixaTinta: "#ffffff",  icone: "ri-empathize-line",       tema: "Lúpus, Alzheimer e fibromialgia." },
   3:  { nome: "Março Lilás",         cor: "#9c4dcc",  corTxt: "#9c4dcc",  corClara: "#b478d8", 
